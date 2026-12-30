@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.png" alt="Mind // Machine: brain-computer interfaces and systems programming" width="100%">
+</p>
 
-<!--
-**shrivatsa-r-joshi/shrivatsa-r-joshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">hi, i’m Shrivatsa</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  a student exploring where neurons meet machine code.<br>
+  interested in brain-computer interfaces and system-level programming.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <code>signals in</code> → <code>bytes through</code> → <code>action out</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME?tab=repositories">projects</a> ·
+  <a href="mailto:YOUR_EMAIL">email</a>
+</p>
