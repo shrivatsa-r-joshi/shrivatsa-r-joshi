@@ -1,4 +1,4 @@
-<img src="assets/brain.png" alt="Halftone sticker of a brain" width="280" align="left" hspace="24">
+<img src="assets/brain.png" alt="Halftone sticker of a brain" width="260" align="left" hspace="24">
 
 ### hey, i’m Shrivatsa R Joshi.
 
