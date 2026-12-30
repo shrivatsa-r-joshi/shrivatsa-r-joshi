@@ -1,19 +1,9 @@
-<p align="center">
-  <img src="banner.png" alt="Mind // Machine: brain-computer interfaces and systems programming" width="100%">
-</p>
+<img src="assets/brain.png" alt="Halftone sticker of a brain" width="280" align="left" hspace="24">
 
-<h3 align="center">hi, i’m Shrivatsa</h3>
+### hey, i’m Shrivatsa R Joshi.
 
-<p align="center">
-  a student exploring where neurons meet machine code.<br>
-  interested in brain-computer interfaces and system-level programming.
-</p>
+**i work close to the system, with my eyes on the brain.**
 
-<p align="center">
-  <code>signals in</code> → <code>bytes through</code> → <code>action out</code>
-</p>
+creator of **Orbit**, a shell. i build with C++ and Python, and i’m currently diving into brain-computer interfaces.
 
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">projects</a> ·
-  <a href="mailto:YOUR_EMAIL">email</a>
-</p>
+<br clear="left">
