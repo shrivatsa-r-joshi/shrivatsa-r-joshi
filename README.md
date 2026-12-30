@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Mind // Machine: brain-computer interfaces and systems programming" width="100%">
+  <img src="banner.png" alt="Mind // Machine: brain-computer interfaces and systems programming" width="100%">
 </p>
 
 <h3 align="center">hi, i’m Shrivatsa</h3>
